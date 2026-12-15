@@ -18,8 +18,6 @@ video {
   display: block;
 }
 
-
-
 .hero {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -29,9 +27,6 @@ video {
   height: 60vh;
   object-fit: cover;
 }
-
-
-
 
 .produkter img {
   height: 400px;
@@ -117,7 +112,7 @@ footer {
     padding: 20px 60px;
   }
 
-    .hero img {
+  .hero img {
     height: 80vh;
   }
 
@@ -148,5 +143,95 @@ footer {
 
   .special img {
     margin-top: 0;
+  }
+}
+
+/* Kontakt side */
+
+.kontakt-section {
+  background: #ffffff;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.kontakt-section h1 {
+  font:
+    normal 38px Georgia,
+    serif;
+  margin-bottom: 90px;
+}
+
+.kontakt-section p {
+  font:
+    18px/1.7 Arial,
+    sans-serif;
+  color: #625e54;
+  max-width: 750px;
+  margin: auto;
+}
+
+.kontakt-section .email,
+.kontakt-section .response {
+  margin-top: 60px;
+}
+
+.kontakt-section a {
+  color: #1c1915;
+}
+
+@media (max-width: 600px) {
+  .kontakt-section h1 {
+    font-size: 28px;
+    margin-bottom: 60px;
+  }
+
+  .kontakt-section p {
+    font-size: 15px;
+  }
+}
+
+/* Kontakt side */
+
+.kontakt-section {
+  background: #ffffff;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.kontakt-section h1 {
+  font:
+    normal 38px Georgia,
+    serif;
+  margin-bottom: 90px;
+}
+
+.kontakt-section p {
+  font:
+    18px/1.7 Arial,
+    sans-serif;
+  color: #625e54;
+  max-width: 750px;
+  margin: auto;
+}
+
+.kontakt-section .email,
+.kontakt-section .response {
+  margin-top: 60px;
+}
+
+.kontakt-section a {
+  color: #1c1915;
+}
+
+@media (max-width: 600px) {
+  .kontakt-section h1 {
+    font-size: 28px;
+    margin-bottom: 60px;
+  }
+
+  .kontakt-section p {
+    font-size: 15px;
   }
 }
