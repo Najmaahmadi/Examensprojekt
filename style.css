@@ -12,13 +12,12 @@ body {
   text-align: center;
 }
 
+
 img,
 video {
   width: 100%;
   display: block;
 }
-
-
 
 .hero {
   display: grid;
