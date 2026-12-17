@@ -80,6 +80,31 @@ h2 {
   margin-bottom: 20px;
 }
 
+/*popop eksamensprojekt*/
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 10px 10px #999;
+  font-family: aboreto;
+  animation:
+    pop 0.5s ease,
+    fadeOut 1s ease 1s forwards;
+  z-index: 9999;
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
 /* Produkter: 2 ved siden af hinanden på mobil */
 .produkter {
   display: grid;
