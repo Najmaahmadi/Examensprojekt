@@ -11,3 +11,4 @@ const images = document.querySelectorAll('.produkter img');
 images.forEach((img, index) => {
     img.setAttribute('src', data[index].image);
 });
+
